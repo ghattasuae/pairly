@@ -20,7 +20,7 @@
   },
   "dependencies": {
     "@pairly/shared-ts": "workspace:*",
-    "better-auth": "1.7.7",
+    "better-auth": "1.7.16",
     "class-variance-authority": "^0.7.1",
     "clsx": "^2.1.1",
     "cmdk": "^1.1.1",
